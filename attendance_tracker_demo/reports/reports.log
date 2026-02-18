@@ -1,0 +1,5 @@
+[2026-02-18 06:25:13] --- Attendance Report Run: 2026-02-18 06:25:13 ---
+[2026-02-18 06:25:13] ALERT SENT TO alice@example.com: OK: Alice Johnson, your attendance is 93.3%.
+[2026-02-18 06:25:13] ALERT SENT TO bob@example.com: URGENT: Bob Smith, your attendance is 46.7%. You will fail this class.
+[2026-02-18 06:25:13] ALERT SENT TO charlie@example.com: URGENT: Charlie Davis, your attendance is 26.7%. You will fail this class.
+[2026-02-18 06:25:13] ALERT SENT TO diana@example.com: OK: Diana Prince, your attendance is 100.0%.
